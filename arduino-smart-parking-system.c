@@ -1,3 +1,11 @@
+/*
+ * Course: Arduino Smart Parking System
+ * Platform: Arduino
+ * Author: Ashraf S A AlMadhoun
+ * Purpose: Auto-generated metadata block to document the learning goals.
+ * Notes: Auto-generated metadata block (2025-11-18)
+ */
+
 #include <stdio.h> // Standard I/O for illustrative prints
 #include <string.h> // String utilities for messages
 
@@ -62,6 +70,7 @@ void loop(void) { // Main loop
   delay(500); // Sample every 0.5s
 }
 
+// Main routine: orchestrates the arduino smart parking system scenario
 int main(void) { // Entry point for illustration
   setup(); // Initialize
   for (int i = 0; i < 10; ++i) { // Simulate runtime
